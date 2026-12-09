@@ -8,7 +8,7 @@
     "price": "🎄🎁 Noch Geschenke gesucht? Garantiert bis Weihnachten da!³⁹ Spare 5.95€ Versand mit Lidl Plus ab 49€³²ᵃ",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:37.500Z",
+    "scrapedAt": "2026-12-09T18:50:47.534Z",
     "branch": null,
     "plz": null
   },
@@ -21,20 +21,7 @@
     "price": "15.99€",
     "oldPrice": "19.99 €Ehemaliger Preis 19.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.660Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "Rossmann",
-    "storeId": "rossmann",
-    "title": "Babydream Premium Windeln Monatspack XXL Gr. 7, 112 Stück, ab 16 kg",
-    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-monatspack-xxl-gr-7-112-stueck-ab-16-kg/p/2001234019347",
-    "image": "https://www.rossmann.de/media-neu/578/MAM_57862966/MAM_57862966_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
-    "price": "15.99€",
-    "oldPrice": "19.99 €Ehemaliger Preis 19.99 €",
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.408Z",
     "branch": null,
     "plz": null
   },
@@ -47,7 +34,20 @@
     "price": "15.99€",
     "oldPrice": "19.99 €Ehemaliger Preis 19.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "Rossmann",
+    "storeId": "rossmann",
+    "title": "Babydream Premium Windeln Monatspack XXL Gr. 7, 112 Stück, ab 16 kg",
+    "url": "https://www.rossmann.de/de/baby-und-spielzeug-babydream-premium-windeln-monatspack-xxl-gr-7-112-stueck-ab-16-kg/p/2001234019347",
+    "image": "https://www.rossmann.de/media-neu/578/MAM_57862966/MAM_57862966_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
+    "price": "15.99€",
+    "oldPrice": "19.99 €Ehemaliger Preis 19.99 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -60,7 +60,7 @@
     "price": "(10 Stück = 1,75 €)",
     "oldPrice": "13.99 €Ehemaliger Preis 13.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -73,7 +73,7 @@
     "price": "(10 Stück = 1,55 €)",
     "oldPrice": "13.99 €Ehemaliger Preis 13.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -86,7 +86,7 @@
     "price": "(10 Stück = 1,40 €)",
     "oldPrice": "13.99 €Ehemaliger Preis 13.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -99,46 +99,7 @@
     "price": "15.99€",
     "oldPrice": "19.99 €Ehemaliger Preis 19.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "Rossmann",
-    "storeId": "rossmann",
-    "title": "Pukka Adventskalender mit Bio-Tee 2026, 39,6 g",
-    "url": "https://www.rossmann.de/de/adventskalender-pukka-adventskalender-mit-bio-tee-2026-396-g/p/5063270119426",
-    "image": "https://www.rossmann.de/media-neu/571/MAM_57165158/MAM_57165158_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
-    "price": "(1 kg = 189,14 €)",
-    "oldPrice": "12.99 €Ehemaliger Preis 12.99 €",
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "Rossmann",
-    "storeId": "rossmann",
-    "title": "Lindt Roland Kaiser Adventskalender 2026",
-    "url": "https://www.rossmann.de/de/adventskalender-lindt-roland-kaiser-adventskalender-2026/p/4270004415926",
-    "image": "https://www.rossmann.de/media-neu/569/MAM_56958443/MAM_56958443_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
-    "price": "(1 kg = 81,19 €)",
-    "oldPrice": "16.99 €Ehemaliger Preis 16.99 €",
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "Rossmann",
-    "storeId": "rossmann",
-    "title": "3Bears Overnight Oats Kokos Himbeere",
-    "url": "https://www.rossmann.de/de/lebensmittel-3bears-overnight-oats-kokos-himbeere/p/4260462987530",
-    "image": "https://www.rossmann.de/media-neu/580/MAM_58057870/MAM_58057870_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
-    "price": "(1 kg = 9,98 €)",
-    "oldPrice": "4.99 €Ehemaliger Preis 4.99 €",
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -151,7 +112,7 @@
     "price": "(1 WL = 0,08 €)",
     "oldPrice": "9.99 €Ehemaliger Preis 9.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -164,33 +125,20 @@
     "price": "(10 Stück = 1,27 €)",
     "oldPrice": "13.99 €Ehemaliger Preis 13.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
   {
     "store": "Rossmann",
     "storeId": "rossmann",
-    "title": "3Bears Overnight Oats Sallys Peanut Brownie",
-    "url": "https://www.rossmann.de/de/lebensmittel-3bears-overnight-oats-sallys-peanut-brownie/p/4260462988155",
-    "image": "https://www.rossmann.de/media-neu/580/MAM_58058736/MAM_58058736_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
-    "price": "(1 kg = 9,98 €)",
-    "oldPrice": "4.99 €Ehemaliger Preis 4.99 €",
+    "title": "Lindt Roland Kaiser Adventskalender 2026",
+    "url": "https://www.rossmann.de/de/adventskalender-lindt-roland-kaiser-adventskalender-2026/p/4270004415926",
+    "image": "https://www.rossmann.de/media-neu/569/MAM_56958443/MAM_56958443_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
+    "price": "(1 kg = 81,19 €)",
+    "oldPrice": "16.99 €Ehemaliger Preis 16.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "Rossmann",
-    "storeId": "rossmann",
-    "title": "adidas Ice Dive Trio Geschenkset",
-    "url": "https://www.rossmann.de/de/pflege-und-duft-adidas-ice-dive-trio-geschenkset/p/3616307985963",
-    "image": "https://www.rossmann.de/media-neu/577/MAM_57707053/MAM_57707053_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
-    "price": "9.99€",
-    "oldPrice": null,
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -203,7 +151,7 @@
     "price": "(1 WL = 0,08 €)",
     "oldPrice": "9.99 €Ehemaliger Preis 9.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -216,33 +164,7 @@
     "price": "(1 L = 139,90 €)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "Rossmann",
-    "storeId": "rossmann",
-    "title": "3Bears Overnight Oats Nussecke",
-    "url": "https://www.rossmann.de/de/lebensmittel-3bears-overnight-oats-nussecke/p/4260462988056",
-    "image": "https://www.rossmann.de/media-neu/580/MAM_58057222/MAM_58057222_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
-    "price": "(1 kg = 9,98 €)",
-    "oldPrice": "4.99 €Ehemaliger Preis 4.99 €",
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "Rossmann",
-    "storeId": "rossmann",
-    "title": "KoRo Protein Bar Vanilla Cookie Dough Style",
-    "url": "https://www.rossmann.de/de/lebensmittel-koro-protein-bar-vanilla-cookie-dough-style/p/4255582819656",
-    "image": "https://www.rossmann.de/media-neu/580/MAM_58067755/MAM_58067755_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
-    "price": "(1 kg = 36,33 €)",
-    "oldPrice": "2.29 €Ehemaliger Preis 2.29 €",
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -255,7 +177,7 @@
     "price": "(1 WL = 0,08 €)",
     "oldPrice": "9.99 €Ehemaliger Preis 9.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -268,7 +190,33 @@
     "price": "(1 L = 266,40 €)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "Rossmann",
+    "storeId": "rossmann",
+    "title": "KoRo Protein Bar Vanilla Cookie Dough Style",
+    "url": "https://www.rossmann.de/de/lebensmittel-koro-protein-bar-vanilla-cookie-dough-style/p/4255582819656",
+    "image": "https://www.rossmann.de/media-neu/580/MAM_58067755/MAM_58067755_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
+    "price": "(1 kg = 36,33 €)",
+    "oldPrice": "2.29 €Ehemaliger Preis 2.29 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "Rossmann",
+    "storeId": "rossmann",
+    "title": "3Bears Overnight Oats Nussecke",
+    "url": "https://www.rossmann.de/de/lebensmittel-3bears-overnight-oats-nussecke/p/4260462988056",
+    "image": "https://www.rossmann.de/media-neu/580/MAM_58057222/MAM_58057222_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
+    "price": "(1 kg = 9,98 €)",
+    "oldPrice": "4.99 €Ehemaliger Preis 4.99 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -281,7 +229,7 @@
     "price": "(1 L = 239,90 €)",
     "oldPrice": "29.99 €Ehemaliger Preis 29.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -294,7 +242,20 @@
     "price": "(1 L = 20,27 €)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "Rossmann",
+    "storeId": "rossmann",
+    "title": "KoRo Hafer-Doppelkeks mit Erdnussbutterfüllung",
+    "url": "https://www.rossmann.de/de/lebensmittel-koro-hafer-doppelkeks-mit-erdnussbutterfuellung/p/4255582809879",
+    "image": "https://www.rossmann.de/media-neu/164/MAM_16408119/MAM_16408119_SHOP_IMAGE_2.0.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
+    "price": "(1 kg = 15,78 €)",
+    "oldPrice": "2.99 €Ehemaliger Preis 2.99 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -307,7 +268,7 @@
     "price": "(1 kg = 9,98 €)",
     "oldPrice": "4.99 €Ehemaliger Preis 4.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -320,7 +281,46 @@
     "price": "(1 kg = 65,11 €)",
     "oldPrice": "23.99 €Ehemaliger Preis 23.99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:20:52.661Z",
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "Rossmann",
+    "storeId": "rossmann",
+    "title": "Somat Excellence Premium 5in1 Caps Vorteilspack",
+    "url": "https://www.rossmann.de/de/haushalt-somat-excellence-premium-5in1-caps-vorteilspack/p/4015200037141",
+    "image": "https://www.rossmann.de/media-neu/522/MAM_52285819/MAM_52285819_SHOP_IMAGE_2.1.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
+    "price": "(10 Stück = 1,60 €)",
+    "oldPrice": "14.49 €Ehemaliger Preis 14.49 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "Rossmann",
+    "storeId": "rossmann",
+    "title": "claro Classic Geschirrspültabs XXL Grosspackung",
+    "url": "https://www.rossmann.de/de/haushalt-claro-classic-geschirrspueltabs-xxl-grosspackung/p/9005835311773",
+    "image": "https://www.rossmann.de/media-neu/522/MAM_52294394/MAM_52294394_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
+    "price": "10.32€",
+    "oldPrice": "12.90 €Ehemaliger Preis 12.90 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "Rossmann",
+    "storeId": "rossmann",
+    "title": "3Bears Overnight Oats Banana Split",
+    "url": "https://www.rossmann.de/de/lebensmittel-3bears-overnight-oats-banana-split/p/4260462987622",
+    "image": "https://www.rossmann.de/media-neu/572/MAM_57274592/MAM_57274592_SHOP_IMAGE_1.4.png?quality=85&auto=webp&width=160&height=160&fit=bounds&format=webp&canvas=160%2C160",
+    "price": "(1 kg = 9,98 €)",
+    "oldPrice": "4.99 €Ehemaliger Preis 4.99 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:51:02.409Z",
     "branch": null,
     "plz": null
   },
@@ -333,7 +333,20 @@
     "price": "0,39 €",
     "oldPrice": "1,09 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:38.166Z",
+    "scrapedAt": "2026-12-09T18:51:48.437Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "dm-drogerie markt",
+    "storeId": "dm",
+    "title": "Adventskalender 2026 Kneipp",
+    "url": "https://www.dm.de/p/d/3135925/kneipp-adventskalender-2026",
+    "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787669510/assets/pas/images/321352a2-0628-4dc8-93c1-66808ea5ec53/kneipp-adventskalender-2026",
+    "price": "1 St (34,95 € je 1 St)",
+    "oldPrice": "Vorheriger Preis:49,95 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
@@ -346,7 +359,7 @@
     "price": "1 St (6,95 € je 1 St)",
     "oldPrice": "Vorheriger Preis:8,95 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.561Z",
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
@@ -359,7 +372,7 @@
     "price": "1 St (19,95 € je 1 St)",
     "oldPrice": "Vorheriger Preis:29,95 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.561Z",
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
@@ -372,33 +385,7 @@
     "price": "1 St (6,95 € je 1 St)",
     "oldPrice": "Vorheriger Preis:8,95 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.561Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "dm-drogerie markt",
-    "storeId": "dm",
-    "title": "Kissen Rakete aus Polyester (55x30x30 cm) dm home",
-    "url": "https://www.dm.de/p/d/3150630/dm-home-kissen-rakete-aus-polyester-55x30x30-cm",
-    "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1787523459/assets/pas/images/4b11797f-594f-4343-92fd-315f29d63727/dm-home-kissen-rakete-aus-polyester-55x30x30-cm",
-    "price": "1 St (9,95 € je 1 St)",
-    "oldPrice": "Vorheriger Preis:14,95 €",
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.562Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "dm-drogerie markt",
-    "storeId": "dm",
-    "title": "Vase aus Glas geriffelt, transparent (14,5x14,5x19,5 cm) dm home",
-    "url": "https://www.dm.de/p/d/3135003/dm-home-vase-aus-glas-geriffelt-transparent-14-5x14-5x19-5-cm",
-    "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790892970/assets/pas/images/8ed9b36c-3c49-4801-af63-367e29494e3b/dm-home-vase-aus-glas-geriffelt-transparent-14-5x14-5x19-5-cm",
-    "price": "1 St (11,95 € je 1 St)",
-    "oldPrice": "Vorheriger Preis:14,95 €",
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.562Z",
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
@@ -411,20 +398,20 @@
     "price": "0,012 l (662,50 € je 1 l)",
     "oldPrice": "Vorheriger Preis:12,95 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.562Z",
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
   {
     "store": "dm-drogerie markt",
     "storeId": "dm",
-    "title": "Serum Collagen Bank 15% Vitamin C Neutrogena",
-    "url": "https://www.dm.de/p/d/3127025/neutrogena-serum-collagen-bank-15-prozent-vitamin-c",
-    "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779062507/assets/pas/images/a36611f1-e06a-454b-b8bc-abdab2033427/neutrogena-serum-collagen-bank-15-prozent-vitamin-c",
-    "price": "0,015 l (530,00 € je 1 l)",
-    "oldPrice": "Vorheriger Preis:12,95 €",
+    "title": "Vase aus Glas geriffelt, transparent (14,5x14,5x19,5 cm) dm home",
+    "url": "https://www.dm.de/p/d/3135003/dm-home-vase-aus-glas-geriffelt-transparent-14-5x14-5x19-5-cm",
+    "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1790892970/assets/pas/images/8ed9b36c-3c49-4801-af63-367e29494e3b/dm-home-vase-aus-glas-geriffelt-transparent-14-5x14-5x19-5-cm",
+    "price": "1 St (11,95 € je 1 St)",
+    "oldPrice": "Vorheriger Preis:14,95 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.562Z",
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
@@ -437,7 +424,7 @@
     "price": "1 St (1,95 € je 1 St)",
     "oldPrice": "Vorheriger Preis:2,55 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.562Z",
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
@@ -450,7 +437,7 @@
     "price": "Aktueller Preis:37,50 €",
     "oldPrice": "Vorheriger Preis:46,90 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.562Z",
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
@@ -463,7 +450,20 @@
     "price": "1 St (3,95 € je 1 St)",
     "oldPrice": "Vorheriger Preis:5,95 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:21:55.562Z",
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "dm-drogerie markt",
+    "storeId": "dm",
+    "title": "Wolljacke, rosa, Gr. 110/116 Mikk-Line",
+    "url": "https://www.dm.de/p/d/3103990/mikk-line-wolljacke-rosa-gr-110-116",
+    "image": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/v1779832915/assets/pas/images/824e4a27-0d44-4bb5-b3bd-f562ebf6e61a/mikk-line-wolljacke-rosa-gr-110-116",
+    "price": "Aktueller Preis:29,50 €",
+    "oldPrice": "Vorheriger Preis:36,90 €",
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:52:03.474Z",
     "branch": null,
     "plz": null
   },
@@ -476,7 +476,7 @@
     "price": "3,99 €²",
     "oldPrice": "4,99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -489,7 +489,7 @@
     "price": "3,99 €²",
     "oldPrice": "4,99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -502,7 +502,7 @@
     "price": "0,59 €²",
     "oldPrice": "0,69 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -515,7 +515,7 @@
     "price": "0,59 €²",
     "oldPrice": "0,69 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -528,7 +528,7 @@
     "price": "0,59 €²",
     "oldPrice": "0,69 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -541,7 +541,7 @@
     "price": "0,59 €²",
     "oldPrice": "0,69 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -554,7 +554,7 @@
     "price": "0,59 €²",
     "oldPrice": "0,69 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -567,7 +567,7 @@
     "price": "0,49 €²",
     "oldPrice": "0,59 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -580,7 +580,7 @@
     "price": "1,49 €²",
     "oldPrice": "1,65 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -593,7 +593,7 @@
     "price": "4,99 €²",
     "oldPrice": "5,99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -606,7 +606,7 @@
     "price": "0,99 €²",
     "oldPrice": "1,29 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -619,7 +619,7 @@
     "price": "5,49 €²",
     "oldPrice": "5,99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -632,7 +632,7 @@
     "price": "49,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -645,7 +645,7 @@
     "price": "129,00 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -658,7 +658,7 @@
     "price": "39,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -671,7 +671,7 @@
     "price": "14,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -684,7 +684,7 @@
     "price": "14,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -697,7 +697,7 @@
     "price": "19,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -710,7 +710,7 @@
     "price": "12,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -723,7 +723,7 @@
     "price": "19,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -736,7 +736,7 @@
     "price": "14,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -749,7 +749,7 @@
     "price": "14,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -762,7 +762,7 @@
     "price": "59,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -775,7 +775,7 @@
     "price": "0,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -788,7 +788,7 @@
     "price": "2,29 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -801,7 +801,7 @@
     "price": "0,79 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -814,7 +814,7 @@
     "price": "3,79 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -827,7 +827,7 @@
     "price": "2,59 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -840,7 +840,7 @@
     "price": "(5,14 €/1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -853,7 +853,7 @@
     "price": "8,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -866,7 +866,7 @@
     "price": "2,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -879,7 +879,7 @@
     "price": "+ 0,25 € Pfand EINWEG",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -892,7 +892,7 @@
     "price": "1,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -905,7 +905,7 @@
     "price": "2,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.693Z",
     "branch": null,
     "plz": null
   },
@@ -918,7 +918,33 @@
     "price": "0,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "ALDI Süd",
+    "storeId": "aldi_s",
+    "title": "Äpfel süß-säuerlich 1 kg",
+    "url": "https://www.aldi-sued.de/produkt/aldi-aepfel-suess-saeuerlich-1-kg-000000000000778363",
+    "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/1b68ee54-e786-4c10-a7b9-d07d6958bcdc/pfel%20ssuerlich%201%20kg",
+    "price": "1,59 €",
+    "oldPrice": null,
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
+    "branch": null,
+    "plz": null
+  },
+  {
+    "store": "ALDI Süd",
+    "storeId": "aldi_s",
+    "title": "Trauben hell, kernlos 500 g",
+    "url": "https://www.aldi-sued.de/produkt/natur-lieblinge-trauben-hell-kernlos-500-g-000000000000228798",
+    "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/83467011-b5d6-4500-9984-e125bd787924/Trauben%20hell%20kernlos%20500%20g",
+    "price": "2,19 €",
+    "oldPrice": null,
+    "discountPercent": null,
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -931,7 +957,7 @@
     "price": "(1,25 €/1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -944,7 +970,7 @@
     "price": "2,49 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -957,7 +983,7 @@
     "price": "7,49 €²",
     "oldPrice": "9,49 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -970,20 +996,20 @@
     "price": "5,99 €²",
     "oldPrice": "7,79 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
   {
     "store": "ALDI Süd",
     "storeId": "aldi_s",
-    "title": "Kaki, Stück",
-    "url": "https://www.aldi-sued.de/produkt/no-brand-kaki-stueck-000000000000229283",
-    "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/8ad07576-fc72-4606-8f43-e18ece4c4875/Kaki%20Stck",
-    "price": "0,55 €",
+    "title": "Zespri Kiwi grün, Stück",
+    "url": "https://www.aldi-sued.de/produkt/no-brand-zespri-kiwi-gruen-stueck-000000000000229338",
+    "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/e697bf8d-5778-4f0e-9bb3-6c5f26ad8558/Zespri%20Kiwi%20grn%20Stck",
+    "price": "0,25 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -996,7 +1022,7 @@
     "price": "0,75 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1009,7 +1035,7 @@
     "price": "2,79 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1022,7 +1048,7 @@
     "price": "0,49 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1035,7 +1061,7 @@
     "price": "3,49 €/1 kg",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1048,33 +1074,7 @@
     "price": "1,29 €²",
     "oldPrice": "1,99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "ALDI Süd",
-    "storeId": "aldi_s",
-    "title": "Bio Ingwer",
-    "url": "https://www.aldi-sued.de/produkt/no-brand-bio-ingwer-000000000000525149",
-    "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/04d8314d-cbe8-4ebb-97e4-5879ef7539a4/Bio%20Ingwer",
-    "price": "3,90 €/1 kg",
-    "oldPrice": null,
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
-    "branch": null,
-    "plz": null
-  },
-  {
-    "store": "ALDI Süd",
-    "storeId": "aldi_s",
-    "title": "Bio Speisezwiebeln, gelb 750 g",
-    "url": "https://www.aldi-sued.de/produkt/nur-nur-natur-bio-speisezwiebeln-gelb-750-g-000000000000606092",
-    "image": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/306/82b26373-64c9-43be-a948-1e27180f1f61/Bio%20Speisezwiebeln%20gelb%20750%20g",
-    "price": "1,19 €",
-    "oldPrice": null,
-    "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1087,7 +1087,7 @@
     "price": "6,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1100,7 +1100,7 @@
     "price": "1,49 €",
     "oldPrice": "1,79 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1113,7 +1113,7 @@
     "price": "1,69 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1126,7 +1126,7 @@
     "price": "2,99 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1139,7 +1139,7 @@
     "price": "1,69 €",
     "oldPrice": "1,99 €",
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1152,7 +1152,7 @@
     "price": "1,49 €¹",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1165,7 +1165,7 @@
     "price": "1,95 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1178,7 +1178,7 @@
     "price": "1,79 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1191,7 +1191,7 @@
     "price": "2,99 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1204,7 +1204,7 @@
     "price": "2,69 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1217,7 +1217,7 @@
     "price": "2,79 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1230,7 +1230,7 @@
     "price": "1,99 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:29:09.486Z",
+    "scrapedAt": "2026-12-09T18:59:08.694Z",
     "branch": null,
     "plz": null
   },
@@ -1243,7 +1243,7 @@
     "price": "1,11 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1256,7 +1256,7 @@
     "price": "2,39 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1269,7 +1269,7 @@
     "price": "79,99 €*",
     "oldPrice": "99,99 €",
     "discountPercent": 10,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1282,7 +1282,7 @@
     "price": "4,99 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1295,7 +1295,7 @@
     "price": "1,99 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1308,7 +1308,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1321,7 +1321,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1334,7 +1334,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1347,7 +1347,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1360,7 +1360,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1373,7 +1373,7 @@
     "price": "0,5 kg (1,98 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1386,7 +1386,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1399,7 +1399,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1412,7 +1412,7 @@
     "price": "0,25 l (3,96 € / 1 l)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1425,7 +1425,7 @@
     "price": "0,75 l (7,32 € / 1 l)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:30:30.073Z",
+    "scrapedAt": "2026-12-09T19:00:28.367Z",
     "branch": "chemnitz",
     "plz": null
   },
@@ -1438,7 +1438,7 @@
     "price": "2,49 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1451,7 +1451,7 @@
     "price": "79,99 €*",
     "oldPrice": "99,99 €",
     "discountPercent": 10,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1464,7 +1464,7 @@
     "price": "2,99 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1477,7 +1477,7 @@
     "price": "1,99 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1490,7 +1490,7 @@
     "price": "79,99 €*",
     "oldPrice": "199,95 €",
     "discountPercent": 55,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1503,7 +1503,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1516,7 +1516,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1529,7 +1529,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1542,7 +1542,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1555,7 +1555,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1568,7 +1568,7 @@
     "price": "0,5 kg (1,98 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1581,7 +1581,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1594,7 +1594,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1607,7 +1607,7 @@
     "price": "0,25 l (3,96 € / 1 l)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1620,7 +1620,7 @@
     "price": "0,75 l (7,32 € / 1 l)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:32:21.834Z",
+    "scrapedAt": "2026-12-09T19:02:18.685Z",
     "branch": "essen",
     "plz": null
   },
@@ -1633,7 +1633,7 @@
     "price": "1,11 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1646,7 +1646,7 @@
     "price": "2,39 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1659,7 +1659,7 @@
     "price": "79,99 €*",
     "oldPrice": "99,99 €",
     "discountPercent": 10,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1672,7 +1672,7 @@
     "price": "4,99 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1685,7 +1685,7 @@
     "price": "1,99 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1698,7 +1698,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1711,7 +1711,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1724,7 +1724,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1737,7 +1737,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1750,7 +1750,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1763,7 +1763,7 @@
     "price": "0,5 kg (1,98 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1776,7 +1776,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1789,7 +1789,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1802,7 +1802,7 @@
     "price": "0,25 l (3,96 € / 1 l)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1815,7 +1815,7 @@
     "price": "0,75 l (7,32 € / 1 l)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1828,7 +1828,7 @@
     "price": "Preis: 35,00 €",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:34:29.611Z",
+    "scrapedAt": "2026-12-09T19:04:25.414Z",
     "branch": "hamburg-lurup",
     "plz": null
   },
@@ -1841,7 +1841,7 @@
     "price": "2,49 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1854,7 +1854,7 @@
     "price": "79,99 €*",
     "oldPrice": "99,99 €",
     "discountPercent": 10,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1867,7 +1867,7 @@
     "price": "2,99 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1880,7 +1880,7 @@
     "price": "1,99 €*",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1893,7 +1893,7 @@
     "price": "79,99 €*",
     "oldPrice": "199,95 €",
     "discountPercent": 55,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1906,7 +1906,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1919,7 +1919,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1932,7 +1932,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1945,7 +1945,7 @@
     "price": "0,25 kg (3,96 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1958,7 +1958,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1971,7 +1971,7 @@
     "price": "0,5 kg (1,98 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1984,7 +1984,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -1997,7 +1997,7 @@
     "price": "0,5 kg (1,18 € / 1 kg)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -2010,7 +2010,7 @@
     "price": "0,25 l (3,96 € / 1 l)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   },
@@ -2023,7 +2023,7 @@
     "price": "0,75 l (7,32 € / 1 l)",
     "oldPrice": null,
     "discountPercent": null,
-    "scrapedAt": "2026-12-08T16:44:48.623Z",
+    "scrapedAt": "2026-12-09T19:14:40.469Z",
     "branch": "wesel",
     "plz": null
   }

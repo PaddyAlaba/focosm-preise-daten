@@ -8428,17 +8428,6 @@
  {
   "store": "Netto",
   "storeId": "netto",
-  "title": "Euco Papa Joe's Burger Sauce, 300 ml",
-  "price": "2,29 €",
-  "scrapedAt": "2026-09-07T12:00:00.000Z",
-  "plz": "15344",
-  "ean": "4311596615490",
-  "url": "https://prices.openfoodfacts.org/products/4311596615490",
-  "maerkte": 1
- },
- {
-  "store": "Netto",
-  "storeId": "netto",
   "title": "EURES LED 40W E14",
   "price": "2,99 €",
   "scrapedAt": "2026-10-30T12:00:00.000Z",
@@ -9990,7 +9979,7 @@
  {
   "store": "Netto",
   "storeId": "netto",
-  "title": "jolea Cremeseife Ocean fresh, 150 g",
+  "title": "Jolea Cremeseife Ocean fresh, 150 g",
   "price": "0,55 €",
   "scrapedAt": "2026-10-12T12:00:00.000Z",
   "plz": "81379",
@@ -12047,6 +12036,17 @@
  {
   "store": "Netto",
   "storeId": "netto",
+  "title": "Papa Joe's Burger Sauce, 280 ml",
+  "price": "2,29 €",
+  "scrapedAt": "2026-09-07T12:00:00.000Z",
+  "plz": "15344",
+  "ean": "4311596615490",
+  "url": "https://prices.openfoodfacts.org/products/4311596615490",
+  "maerkte": 1
+ },
+ {
+  "store": "Netto",
+  "storeId": "netto",
   "title": "Papa Joe's Mayonnaise, 500 ml",
   "price": "2,79 €",
   "scrapedAt": "2026-09-08T12:00:00.000Z",
@@ -13566,6 +13566,17 @@
   "store": "PENNY",
   "storeId": "penny",
   "title": "Milprima Frische Vollmilch, 1 l",
+  "price": "1,19 €",
+  "scrapedAt": "2026-12-03T12:00:00.000Z",
+  "plz": "81371",
+  "ean": "26201221",
+  "url": "https://prices.openfoodfacts.org/products/26201221",
+  "maerkte": 1
+ },
+ {
+  "store": "PENNY",
+  "storeId": "penny",
+  "title": "Milprima Frische Vollmilch, 1 l",
   "price": "0,95 €",
   "scrapedAt": "2026-10-01T12:00:00.000Z",
   "plz": "81371",
@@ -13912,17 +13923,6 @@
   "plz": "33659",
   "ean": "4251291113702",
   "url": "https://prices.openfoodfacts.org/products/4251291113702",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
-  "title": "98646 Straufhain Emmentaler, 283 g",
-  "price": "4,78 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "70329",
-  "ean": "2140562004783",
-  "url": "https://prices.openfoodfacts.org/products/2140562004783",
   "maerkte": 1
  },
  {
@@ -14533,17 +14533,6 @@
  {
   "store": "REWE",
   "storeId": "rewe",
-  "title": "Choviva Bunt dragierte Erdnüsse, 300 g",
-  "price": "1,89 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "4070308103877",
-  "url": "https://prices.openfoodfacts.org/products/4070308103877",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
   "title": "Coca-Cola Coke Zero, 330 ml",
   "price": "0,75 €",
   "scrapedAt": "2026-07-21T12:00:00.000Z",
@@ -15094,7 +15083,7 @@
  {
   "store": "REWE",
   "storeId": "rewe",
-  "title": "Frosta High Protein Gemüse Curry Style",
+  "title": "Frosta High Protein Gemüse Curry Style, 400 g",
   "price": "2,22 €",
   "scrapedAt": "2026-12-10T12:00:00.000Z",
   "plz": "33659",
@@ -15721,17 +15710,6 @@
  {
   "store": "REWE",
   "storeId": "rewe",
-  "title": "Ja! Harzer Käse klassisch, 200 g",
-  "price": "1,89 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "4337256835886",
-  "url": "https://prices.openfoodfacts.org/products/4337256835886",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
   "title": "ja! Hirtenkäse",
   "price": "1,49 €",
   "scrapedAt": "2026-10-14T12:00:00.000Z",
@@ -16029,17 +16007,6 @@
  {
   "store": "REWE",
   "storeId": "rewe",
-  "title": "ja! Pfeffer, 50 g",
-  "price": "0,85 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "4337256665384",
-  "url": "https://prices.openfoodfacts.org/products/4337256665384",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
   "title": "ja! Pizza Margherita Mini, 360 g",
   "price": "2,49 €",
   "scrapedAt": "2026-11-19T12:00:00.000Z",
@@ -16068,17 +16035,6 @@
   "plz": "52066",
   "ean": "4337256666893",
   "url": "https://prices.openfoodfacts.org/products/4337256666893",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
-  "title": "Ja! Quick Connect CO₂ Zylinder, 425 g",
-  "price": "5,99 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "4337256990325",
-  "url": "https://prices.openfoodfacts.org/products/4337256990325",
   "maerkte": 1
  },
  {
@@ -16211,17 +16167,6 @@
   "plz": "12051",
   "ean": "4337256280013",
   "url": "https://prices.openfoodfacts.org/products/4337256280013",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
-  "title": "ja! Weiße Bohnen mit Suppengrün, 800 g",
-  "price": "1,19 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "4337256924399",
-  "url": "https://prices.openfoodfacts.org/products/4337256924399",
   "maerkte": 1
  },
  {
@@ -16805,17 +16750,6 @@
   "plz": "33659",
   "ean": "4008671725723",
   "url": "https://prices.openfoodfacts.org/products/4008671725723",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
-  "title": "Old El Paso Mini Tortillas White Corn, 208 g",
-  "price": "3,99 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "8410076482211",
-  "url": "https://prices.openfoodfacts.org/products/8410076482211",
   "maerkte": 1
  },
  {
@@ -18394,17 +18328,6 @@
  {
   "store": "REWE",
   "storeId": "rewe",
-  "title": "REWE Bio Tomaten in Stücken, 400 g",
-  "price": "0,65 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "4337256353014",
-  "url": "https://prices.openfoodfacts.org/products/4337256353014",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
   "title": "REWE Bio VOLLKORN Sandwich, 750 g",
   "price": "2,99 €",
   "scrapedAt": "2026-09-12T12:00:00.000Z",
@@ -19175,17 +19098,6 @@
  {
   "store": "REWE",
   "storeId": "rewe",
-  "title": "Sprite, 1 l",
-  "price": "1,39 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "5449000017932",
-  "url": "https://prices.openfoodfacts.org/products/5449000017932",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
   "title": "Starbucks Creamy Vanilla, 51 g",
   "price": "4,69 €",
   "scrapedAt": "2026-07-31T12:00:00.000Z",
@@ -19357,17 +19269,6 @@
   "plz": "07749",
   "ean": "4008577006001",
   "url": "https://prices.openfoodfacts.org/products/4008577006001",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
-  "title": "wieninger Backhefe Frischhefe, 42 g",
-  "price": "0,15 €",
-  "scrapedAt": "2026-07-01T12:00:00.000Z",
-  "plz": "12051",
-  "ean": "42436898",
-  "url": "https://prices.openfoodfacts.org/products/42436898",
   "maerkte": 1
  },
  {

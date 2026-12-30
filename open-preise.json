@@ -15007,17 +15007,6 @@
   "store": "REWE",
   "storeId": "rewe",
   "title": "Frisch Penny Cherry-Roma Tomaten Klasse 1, 250 g",
-  "price": "0,89 €",
-  "scrapedAt": "2026-07-02T12:00:00.000Z",
-  "plz": "01067",
-  "ean": "8436557138934",
-  "url": "https://prices.openfoodfacts.org/products/8436557138934",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
-  "title": "Frisch Penny Cherry-Roma Tomaten Klasse 1, 250 g",
   "price": "0,75 €",
   "scrapedAt": "2026-07-30T12:00:00.000Z",
   "plz": "15936",
@@ -15716,17 +15705,6 @@
   "plz": "52066",
   "ean": "4337256936903",
   "url": "https://prices.openfoodfacts.org/products/4337256936903",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
-  "title": "ja! Hummus Natur, 200 g",
-  "price": "0,99 €",
-  "scrapedAt": "2026-07-02T12:00:00.000Z",
-  "plz": "01067",
-  "ean": "4337256666428",
-  "url": "https://prices.openfoodfacts.org/products/4337256666428",
   "maerkte": 1
  },
  {

@@ -3907,17 +3907,6 @@
  {
   "store": "Kaufland",
   "storeId": "kaufland",
-  "title": "K-Classic Cashewkerne, 500 g",
-  "price": "4,79 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15344",
-  "ean": "4063367507502",
-  "url": "https://prices.openfoodfacts.org/products/4063367507502",
-  "maerkte": 1
- },
- {
-  "store": "Kaufland",
-  "storeId": "kaufland",
   "title": "K-Classic Chorizo Scharf, 300 g",
   "price": "3,49 €",
   "scrapedAt": "2026-08-03T12:00:00.000Z",
@@ -3990,17 +3979,6 @@
   "plz": "15344",
   "ean": "4063367143175",
   "url": "https://prices.openfoodfacts.org/products/4063367143175",
-  "maerkte": 1
- },
- {
-  "store": "Kaufland",
-  "storeId": "kaufland",
-  "title": "K-Classic Express Reis mediterrane Art, 250 g",
-  "price": "1,19 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15344",
-  "ean": "3760163670010",
-  "url": "https://prices.openfoodfacts.org/products/3760163670010",
   "maerkte": 1
  },
  {
@@ -4633,17 +4611,6 @@
  {
   "store": "Kaufland",
   "storeId": "kaufland",
-  "title": "Kaufland Cashew-Kerne geröstet, ungesalzen, 200 g",
-  "price": "3,79 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15344",
-  "ean": "4038934177679",
-  "url": "https://prices.openfoodfacts.org/products/4038934177679",
-  "maerkte": 1
- },
- {
-  "store": "Kaufland",
-  "storeId": "kaufland",
   "title": "Kaufland Chicken Burger",
   "price": "2,99 €",
   "scrapedAt": "2026-08-11T12:00:00.000Z",
@@ -4749,17 +4716,6 @@
   "plz": "15344",
   "ean": "4001499973802",
   "url": "https://prices.openfoodfacts.org/products/4001499973802",
-  "maerkte": 1
- },
- {
-  "store": "Kaufland",
-  "storeId": "kaufland",
-  "title": "Kaufland Express Reis Mexikanische Art, 250 g",
-  "price": "1,19 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15344",
-  "ean": "3760163670027",
-  "url": "https://prices.openfoodfacts.org/products/3760163670027",
   "maerkte": 1
  },
  {
@@ -6228,17 +6184,6 @@
  {
   "store": "Kaufland",
   "storeId": "kaufland",
-  "title": "XOX Snack Apfel Chips, 100 g",
-  "price": "2,99 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15344",
-  "ean": "4031446863719",
-  "url": "https://prices.openfoodfacts.org/products/4031446863719",
-  "maerkte": 1
- },
- {
-  "store": "Kaufland",
-  "storeId": "kaufland",
   "title": "Zimmermann Original bayrische Bierkugel, 500 g",
   "price": "5,49 €",
   "scrapedAt": "2026-08-03T12:00:00.000Z",
@@ -6663,17 +6608,6 @@
   "plz": "10589",
   "ean": "4016241030603",
   "url": "https://prices.openfoodfacts.org/products/4016241030603",
-  "maerkte": 1
- },
- {
-  "store": "Netto",
-  "storeId": "netto",
-  "title": "Arnold Sørensen Makrelen Filets In Tomatensauce, 125 g",
-  "price": "1,59 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15569",
-  "ean": "4751003926779",
-  "url": "https://prices.openfoodfacts.org/products/4751003926779",
   "maerkte": 1
  },
  {
@@ -8164,17 +8098,6 @@
  {
   "store": "Netto",
   "storeId": "netto",
-  "title": "Coca-Cola Mezzo Mix, 2 l",
-  "price": "1,49 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15569",
-  "ean": "5000112547450",
-  "url": "https://prices.openfoodfacts.org/products/5000112547450",
-  "maerkte": 1
- },
- {
-  "store": "Netto",
-  "storeId": "netto",
   "title": "De Beukelaer Prinzenrolle Schoko, 400 g",
   "price": "2,59 €",
   "scrapedAt": "2026-07-11T12:00:00.000Z",
@@ -8769,17 +8692,6 @@
  {
   "store": "Netto",
   "storeId": "netto",
-  "title": "Genusswelt Geflügelsalat, 200 g",
-  "price": "1,69 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15569",
-  "ean": "4316268744959",
-  "url": "https://prices.openfoodfacts.org/products/4316268744959",
-  "maerkte": 1
- },
- {
-  "store": "Netto",
-  "storeId": "netto",
   "title": "Genusswelt Pfannengemüse französische Art, 750 g",
   "price": "1,99 €",
   "scrapedAt": "2026-07-28T12:00:00.000Z",
@@ -8841,17 +8753,6 @@
   "plz": "15344",
   "ean": "4009249019923",
   "url": "https://prices.openfoodfacts.org/products/4009249019923",
-  "maerkte": 1
- },
- {
-  "store": "Netto",
-  "storeId": "netto",
-  "title": "Golßener Matjeshappen nordischer Art, 200 g",
-  "price": "1,99 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15569",
-  "ean": "4024698490857",
-  "url": "https://prices.openfoodfacts.org/products/4024698490857",
   "maerkte": 1
  },
  {
@@ -10540,17 +10441,6 @@
  {
   "store": "Netto",
   "storeId": "netto",
-  "title": "Larsen Muscheln in Dressing französischer Art, 150 g",
-  "price": "2,59 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15569",
-  "ean": "4751003925697",
-  "url": "https://prices.openfoodfacts.org/products/4751003925697",
-  "maerkte": 1
- },
- {
-  "store": "Netto",
-  "storeId": "netto",
   "title": "Las Cuarenta grüne Oliven entsteint, 170 g",
   "price": "1,29 €",
   "scrapedAt": "2026-07-30T12:00:00.000Z",
@@ -11525,17 +11415,6 @@
   "plz": "04103",
   "ean": "4002627800045",
   "url": "https://prices.openfoodfacts.org/products/4002627800045",
-  "maerkte": 1
- },
- {
-  "store": "Netto",
-  "storeId": "netto",
-  "title": "Naumburger Sächsischer Leberkäse, 200 g",
-  "price": "1,99 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15569",
-  "ean": "4028836808917",
-  "url": "https://prices.openfoodfacts.org/products/4028836808917",
   "maerkte": 1
  },
  {
@@ -12812,17 +12691,6 @@
   "plz": "13055",
   "ean": "4099936001058",
   "url": "https://prices.openfoodfacts.org/products/4099936001058",
-  "maerkte": 1
- },
- {
-  "store": "Netto",
-  "storeId": "netto",
-  "title": "Torney Eiersalat, 220 g",
-  "price": "2,19 €",
-  "scrapedAt": "2026-07-03T12:00:00.000Z",
-  "plz": "15569",
-  "ean": "4260098264456",
-  "url": "https://prices.openfoodfacts.org/products/4260098264456",
   "maerkte": 1
  },
  {

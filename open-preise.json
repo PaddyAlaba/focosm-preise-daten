@@ -15248,17 +15248,6 @@
  {
   "store": "REWE",
   "storeId": "rewe",
-  "title": "Harry |1688|Korn an Korn, 500 g",
-  "price": "1,99 €",
-  "scrapedAt": "2026-07-04T12:00:00.000Z",
-  "plz": "32760",
-  "ean": "4071800000824",
-  "url": "https://prices.openfoodfacts.org/products/4071800000824",
-  "maerkte": 1
- },
- {
-  "store": "REWE",
-  "storeId": "rewe",
   "title": "Heimatgut Popcorn Süss, 90 g",
   "price": "1,99 €",
   "scrapedAt": "2026-12-05T12:00:00.000Z",
